@@ -1,6 +1,8 @@
 ### Rotorflight Suite of LUA scripts for EdgeTx
 
-Note: The work is still work in progress, and probably will always be 😉, but I hope others will find it as useful as I do
+Note: The work is still work in progress, and probably will always be 😉, 
+<br>
+but I hope others will find it as useful as I do
 
 ![image](https://github.com/user-attachments/assets/7a98c153-4e23-4344-b4e4-c2acba6d116c)
 
