@@ -5,6 +5,11 @@ Note: The work is still work in progress, and probably will always be 😉,
 but I hope others will find it as useful as I do
 
 ![image](https://github.com/user-attachments/assets/7a98c153-4e23-4344-b4e4-c2acba6d116c)
+---
+
+<img width="488" height="283" alt="image" src="https://github.com/user-attachments/assets/e64ba49f-81d0-454a-ad93-c7a7bf33ffdf" />
+<br>
+<img width="490" height="285" alt="image" src="https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189" />
 
 ---
 ### Widgets
@@ -33,12 +38,12 @@ a dashboard of most needed info
 * important RF2 telemetry 
 * important elrs telemetry
 
-![image](https://github.com/user-attachments/assets/9b95d285-7881-4286-883a-ad68321e9f7f)
+<img width="488" height="283" alt="image" src="https://github.com/user-attachments/assets/e64ba49f-81d0-454a-ad93-c7a7bf33ffdf" />
 
 ## [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dash-2) - dashboard widget
 different style of dashboard
 
-![image](https://github.com/user-attachments/assets/d2bcee9d-e5be-42a0-b2cc-868a900c5040)
+<img width="490" height="285" alt="image" src="https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189" />
 
 ## [rf2_name](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_name) - name widget
 used in single-tx-model (to many heli) configuration
