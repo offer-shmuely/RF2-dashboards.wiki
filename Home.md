@@ -6,10 +6,21 @@ I still hope others will find it as useful as I do
 
 ![image](https://github.com/user-attachments/assets/7a98c153-4e23-4344-b4e4-c2acba6d116c)
 ---
+## [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dashboard)
+widget present to the pilot:
+* most needed info in big fonts & graphics
+* important RF2 telemetry (with automatic warning color if needed) 
+* important elrs telemetry (with automatic warning color if needed)
+
+### Style 1
 
 <img width="488" height="283" alt="image" src="https://github.com/user-attachments/assets/e64ba49f-81d0-454a-ad93-c7a7bf33ffdf" />
 <br>
+
+### Style 2
+
 <img width="490" height="285" alt="image" src="https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189" />
+
 
 ---
 ### Widgets
@@ -26,10 +37,6 @@ background communication widget
 * replace the original rf2bkg script
 * replace the original rf2tlm script 
 * new technology that detect elrs custom telemetry at correct order is already built-in (so no special procedure is needed for sensor discovery)
-
-So, no need to define any scripts in special-function or custom-script anymore.
-
-![alt text](docs/img/image-1.png)
 
 
 
