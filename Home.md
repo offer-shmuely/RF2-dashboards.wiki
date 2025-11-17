@@ -5,6 +5,8 @@ Note: The work is still work in progress, and probably will always be 😉,
 I still hope others will find it as useful as I do
 
 ![image](https://github.com/user-attachments/assets/7a98c153-4e23-4344-b4e4-c2acba6d116c)
+
+[>>installation<<](https://github.com/offer-shmuely/RF2-dashboards/wiki/Installation)
 ---
 # [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dashboard)
 widget present to the pilot:
@@ -61,12 +63,6 @@ A widget to display the battery capacity left for flying
 
 It based on the information received from the rotorflight controller
 
-## Installation
-1. Download the latest release from this repository
-1. Copy the SCRIPTS folder to the root of your radio's SD card
-1. Copy the WIDGETS folder to the root of your radio's SD card
-1. Restart your radio or reload the scripts
-1. Add the widgets to your screen layout through the EdgeTX/OpenTX widget configuration
 
 ## Requirements
 * Rotorflight 2.2.x and above
