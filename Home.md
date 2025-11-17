@@ -1,4 +1,4 @@
-### Rotorflight Suite of LUA scripts for EdgeTx
+### Rotorflight Suite of LUA scripts for EdgeTx 2.11
 
 Note: The work is still work in progress, and probably will always be 😉, 
 <br>
