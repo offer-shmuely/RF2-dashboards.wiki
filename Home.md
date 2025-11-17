@@ -38,15 +38,19 @@ widget present to the pilot:
 * new technology that detect elrs custom telemetry at correct order is already built-in (so no special procedure is needed for sensor discovery)
 
 
-## [rf2_name](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_name) - name widget
-used in single-tx-model (to many heli) configuration
+## Widget rf2_name
+A widget to display the name arriving from the rotorflight controller
+
+usually used in a single-TX-model that control many Heli's
 
 * display the name of the heli that currently connected (not the name of the TX model)
 * the name come from the ```<craft-name>``` that defined in the configurator
 * when another heli connected the name automatically change 
 
-## rf2_image - image widget
-used in single-tx-model (to many heli) configuration
+## Widget rf2_image
+A widget to display the image of the connected Heli
+
+usually used in a single-TX-model that control many Heli's
 
 * display the image of the heli based on it's name
 * the image should exist on ```/IMAGES/<craft-name>.png```
@@ -55,13 +59,10 @@ used in single-tx-model (to many heli) configuration
 
 
 
----
-<br><br><br>
-
-
-## Requieremns
-* Rotorflight 2.1.x and above
+## Requirements
+* Rotorflight 2.2.x and above
 * edgeTx 2.11.x
-* color touch screen 480x272 resolution (radiomaster TX16s or similar)
-* ELRS protocol (accst may be supported in the future)
+* color touch screen 480x272 resolution (RadioMaster TX16s, Frsky X10s or similar)
+* ELRS protocol (preffered)
+* ACCST (D16)
 * 
