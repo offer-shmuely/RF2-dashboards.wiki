@@ -22,8 +22,6 @@ widget present to the pilot:
 <img width="490" height="285" alt="image" src="https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189" />
 
 
----
-
 # [rf2_server](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-rf2_server)
 
 ### background communication widget
@@ -37,6 +35,7 @@ widget present to the pilot:
 * it replace the (old) original rf2tlm script 
 * new technology that detect elrs custom telemetry at correct order is already built-in (so no special procedure is needed for sensor discovery)
 
+---
 
 ## Widget rf2_name
 A widget to display the name arriving from the rotorflight controller
@@ -57,7 +56,17 @@ usually used in a single-TX-model that control many Heli's
 * when another heli connected the image automatically change
 * it is NOT the image of the model as selected in the model-settings
 
+## Widget rf2_capacity
+A widget to display the battery capacity left for flying
 
+It based on the information received from the rotorflight controller
+
+## Installation
+1. Download the latest release from this repository
+1. Copy the SCRIPTS folder to the root of your radio's SD card
+1. Copy the WIDGETS folder to the root of your radio's SD card
+1. Restart your radio or reload the scripts
+1. Add the widgets to your screen layout through the EdgeTX/OpenTX widget configuration
 
 ## Requirements
 * Rotorflight 2.2.x and above
