@@ -75,3 +75,22 @@ It based on the information received from the rotorflight controller
 * ELRS protocol (preffered)
 * ACCST (D16)
 * 
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
+
+## Credits
+
+- Developed for the Rotorflight community
+- Compatible with EdgeTX operating systems
+- ELRS custom telemetry integration
+
+## Support
+
+For issues, questions, or contributions, please visit the [GitHub repository](https://github.com/offer-shmuely/RF2-dashboards).
+
+## Disclaimer
+
+This software is provided "as is" without warranty of any kind. Always ensure your aircraft is safe to fly and follow all local regulations.
+
