@@ -6,7 +6,7 @@ I still hope others will find it as useful as I do
 
 ![image](https://github.com/user-attachments/assets/7a98c153-4e23-4344-b4e4-c2acba6d116c)
 ---
-## [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dashboard)
+# [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dashboard)
 widget present to the pilot:
 * most needed info in big fonts & graphics
 * important RF2 telemetry (with automatic warning color if needed) 
@@ -23,34 +23,20 @@ widget present to the pilot:
 
 
 ---
-### Widgets
 
-## [rf2_server](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-rf2_server) - communication widget
+# [rf2_server](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-rf2_server)
 
-background communication widget
+### background communication widget
 
 ![image](https://github.com/user-attachments/assets/89f7057b-8385-4e39-acff-27de3c8cd1c5)
 
 * a must have background widget (that serve all other widget)
 * it do all the communication to the FC
-* should be installed on the topbar
-* replace the original rf2bkg script
-* replace the original rf2tlm script 
+* it should be installed on the topbar
+* it replace the original rf2bkg script
+* it replace the (old) original rf2tlm script 
 * new technology that detect elrs custom telemetry at correct order is already built-in (so no special procedure is needed for sensor discovery)
 
-
-
-## [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dashboard) - dashboard widget
-a dashboard of most needed info
-* important RF2 telemetry 
-* important elrs telemetry
-
-<img width="488" height="283" alt="image" src="https://github.com/user-attachments/assets/e64ba49f-81d0-454a-ad93-c7a7bf33ffdf" />
-
-## [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dash-2) - dashboard widget
-different style of dashboard
-
-<img width="490" height="285" alt="image" src="https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189" />
 
 ## [rf2_name](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_name) - name widget
 used in single-tx-model (to many heli) configuration
