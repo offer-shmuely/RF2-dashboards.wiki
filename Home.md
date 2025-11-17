@@ -72,19 +72,10 @@ It based on the information received from the rotorflight controller
 * Rotorflight 2.2.x and above
 * edgeTx 2.11.x
 * color touch screen 480x272 resolution (RadioMaster TX16s, Frsky X10s or similar)
-* ELRS protocol (preffered)
+* ELRS protocol (preferred)
 * ACCST (D16)
 * 
 
-## License
-
-This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
-
-## Credits
-
-- Developed for the Rotorflight community
-- Compatible with EdgeTX operating systems
-- ELRS custom telemetry integration
 
 ## Support
 
