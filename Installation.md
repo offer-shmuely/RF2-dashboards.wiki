@@ -15,3 +15,12 @@
     └── rf2_server/           # Server widget
 ```
 
+## Usage
+
+1. **Setup**: Configure your model to use MSP telemetry over your radio link (ELRS, Crossfire, etc.)
+2. **Add Widgets**: On your radio, go to the screen setup and add the RF2 widgets you want to use
+3. **Configure**: Each widget has customizable options accessible through the widget settings
+4. **Fly**: The dashboard will automatically display telemetry data when your model is powered on and connected
+
+
+
