@@ -13,6 +13,13 @@ widget present to the pilot:
 * most needed info in big fonts & graphics
 * important RF2 telemetry (with automatic warning color if needed) 
 * important elrs telemetry (with automatic warning color if needed)
+* name arriving from the rotorflight controller (usually used in a single-TX-model that control many Heli's)
+* display the name of the heli that currently connected (not the name of the TX model)
+* the name come from the ```<craft-name>``` that defined in the configurator
+* when another heli connected the name automatically change 
+* image based on the craft_name arriving from flight controller 
+
+
 
 ### Style 1
 
@@ -39,27 +46,13 @@ widget present to the pilot:
 
 ---
 
-## Widget rf2_name
-A widget to display the name arriving from the rotorflight controller
-
-usually used in a single-TX-model that control many Heli's
-
-* display the name of the heli that currently connected (not the name of the TX model)
-* the name come from the ```<craft-name>``` that defined in the configurator
-* when another heli connected the name automatically change 
-
-
-
-
-It based on the information received from the rotorflight controller
-
 
 ## Requirements
 * Rotorflight 2.2.x and above
 * edgeTx 2.11.x
-* color touch screen 480x272 resolution (RadioMaster TX16s, Frsky X10s or similar)
+* RadioMaster TX16s, TX15s, Frsky X10s (color touch screen) 
 * ELRS protocol (preferred)
-* ACCST (D16)
+* ACCST (D16) (will need some manual adjustments)
 * 
 
 
