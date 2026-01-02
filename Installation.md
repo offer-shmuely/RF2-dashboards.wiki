@@ -23,9 +23,7 @@
 4. **Fly**: The dashboard will automatically display telemetry data when your model is powered on and connected
 
 
-
-
-<img width="910" height="1001" alt="image" src="https://github.com/user-attachments/assets/91dc1e00-e2b0-44e4-b698-dadce5fb4ffc" />
+<img width="909" height="734" alt="image" src="https://github.com/user-attachments/assets/f214388b-4554-4c2f-9266-65f5111f4abe" />
 
 
 <img width="689" height="891" alt="image" src="https://github.com/user-attachments/assets/655865e9-c09a-4778-a9b4-e5d1ea76dff2" />
