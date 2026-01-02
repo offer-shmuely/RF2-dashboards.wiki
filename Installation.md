@@ -22,6 +22,21 @@
 3. **Configure**: Each widget has customizable options accessible through the widget settings
 4. **Fly**: The dashboard will automatically display telemetry data when your model is powered on and connected
 
+### Telemetry settings
+- VFR or RQly (signal-quality)
+- TPWR (transmit-power)
+- ARM (armed-status)
+- ARMD (disable-flags)
+- Vbat (bat-voltage)
+- Vbec (bec-voltage)
+- Hspd (head-speed)
+- Curr (current)
+- Tesc (esc-temperature)
+- Capa (capacity)
+- PID# (pid-profile)
+- RTE# (rate-profile)
+- Thr (throttle)
+
 
 <img width="909" height="734" alt="image" src="https://github.com/user-attachments/assets/f214388b-4554-4c2f-9266-65f5111f4abe" />
 
