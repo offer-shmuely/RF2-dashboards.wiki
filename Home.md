@@ -48,18 +48,8 @@ usually used in a single-TX-model that control many Heli's
 * the name come from the ```<craft-name>``` that defined in the configurator
 * when another heli connected the name automatically change 
 
-## Widget rf2_image
-A widget to display the image of the connected Heli
 
-usually used in a single-TX-model that control many Heli's
 
-* display the image of the heli based on it's name
-* the image should exist on ```/IMAGES/<craft-name>.png```
-* when another heli connected the image automatically change
-* it is NOT the image of the model as selected in the model-settings
-
-## Widget rf2_capacity
-A widget to display the battery capacity left for flying
 
 It based on the information received from the rotorflight controller
 
