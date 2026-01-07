@@ -6,6 +6,17 @@ I still hope others will find it as useful as I do
 
 ![image](https://github.com/user-attachments/assets/7a98c153-4e23-4344-b4e4-c2acba6d116c)
 
+
+# features 
+I am continuing to update my rotorflight dashboard
+it now have reserved capacity & post flight summary page 
+
+
+
+* post-flight summary dashboard with flight statistics (automatically switch to summary after landing)
+* reserve capacity setting (0-40%) for touse of you who prefer to tfly to 0%
+* track min/max for telemetry sensors, to display on post flight dashbord 
+
 [>>installation<<](https://github.com/offer-shmuely/RF2-dashboards/wiki/Installation)
 ---
 # [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dashboard)
