@@ -19,11 +19,6 @@ widget present to the pilot:
 
 
 # Features 
-I am continuing to update my rotorflight dashboard
-it now have reserved capacity & post flight summary page 
-
-
-
 * post-flight summary dashboard with flight statistics (automatically switch to summary after landing)
 * reserve capacity setting (0-40%) for touse of you who prefer to tfly to 0%
 * track min/max for telemetry sensors, to display on post flight dashbord 
