@@ -6,7 +6,7 @@ I still hope others will find it as useful as I do
 
 ![image](https://github.com/user-attachments/assets/7a98c153-4e23-4344-b4e4-c2acba6d116c)
 
-# [rf2_dashboard](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-%E2%80%90-rf2_dashboard)
+# Widget Concept
 widget present to the pilot:
 * most needed info in big fonts & graphics
 * important RF2 telemetry (with automatic warning color if needed) 
