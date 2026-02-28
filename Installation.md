@@ -47,3 +47,8 @@
 
 
 
+
+## Telemetry setting for FrSky protocol (Vantac 007)
+if you use Frky protocol accst or access, you need to change the name of the sensors manually to the following:
+
+<img width="1179" height="777" alt="image" src="https://github.com/user-attachments/assets/22230791-31e1-43b5-9a54-a7700d17a6c3" />
