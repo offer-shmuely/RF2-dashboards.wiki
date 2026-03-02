@@ -31,16 +31,24 @@ widget present to the pilot:
 
 
 ### Style 1
-
 <img width="488" height="283" alt="image" src="https://github.com/user-attachments/assets/e64ba49f-81d0-454a-ad93-c7a7bf33ffdf" />
+<img width="809" height="490" alt="image" src="https://github.com/user-attachments/assets/1e2fe2b9-c170-472d-bc31-9a921b054879" />
 <br>
 
 ### Style 2
-
 <img width="490" height="285" alt="image" src="https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189" />
+<img width="808" height="491" alt="image" src="https://github.com/user-attachments/assets/0db808b7-15c4-4d72-95ac-a232e5f0fa6b" />
+
+## Style 3 (Nitro)
+<img width="807" height="489" alt="image" src="https://github.com/user-attachments/assets/bdba767d-860b-4709-94d4-8bbf7fca5566" />
+
 
 ### Post flight dashboard (style 1)
 <img width="496" height="284" alt="image" src="https://github.com/user-attachments/assets/49349776-cbca-45e4-8ce9-95eb2cde1b9f" />
+<img width="810" height="487" alt="image" src="https://github.com/user-attachments/assets/98cc5362-39e2-49c5-ad45-35d0bb90e767" />
+
+### Post flight dashboard (style 2)
+<img width="810" height="493" alt="image" src="https://github.com/user-attachments/assets/0ebd90f4-63af-4d1f-8f2f-c5444848ed74" />
 
 
 # [rf2_server](https://github.com/offer-shmuely/rf2-touch-suite-edgeTx/wiki/widget-rf2_server)
