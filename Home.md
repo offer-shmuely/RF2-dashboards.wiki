@@ -1,6 +1,6 @@
 ### Rotorflight Dashboards LUA scripts for EdgeTx 2.11
 
-Note: The work is still work in progress, and probably will always be 😉, 
+Note: The work is still work in progress, and probably will always be 😉.
 <br>
 I still hope others will find it as useful as I do
 
