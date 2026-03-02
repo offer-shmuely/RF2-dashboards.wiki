@@ -19,9 +19,12 @@ widget present to the pilot:
 
 
 # Features 
-* post-flight summary dashboard with flight statistics (automatically switch to summary after landing)
-* reserve capacity setting (0-40%) for touse of you who prefer to tfly to 0%
-* track min/max for telemetry sensors, to display on post flight dashbord 
+* End-of-flight summary dashboard with flight statistics
+  * automatically switch to summary after landing
+  * automatically track min/max for telemetry sensors.
+  * The dashboard change automatically after disarm
+  * Considerable effort has been invested in defining the telemetry indicators to enable a clear, at-a-glance assessment of system status — whether operating within acceptable parameters (green/orange) or requiring further investigation (red).
+* reserve capacity setting (0-40%) for those of you who prefer to fly to 0%
 
 [>>installation<<](https://github.com/offer-shmuely/RF2-dashboards/wiki/Installation)
 ---
