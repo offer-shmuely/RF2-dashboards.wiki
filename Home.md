@@ -26,7 +26,8 @@ widget present to the pilot:
   * Considerable effort has been invested in defining the telemetry indicators to enable a clear, at-a-glance assessment of system status — whether operating within acceptable parameters (green/orange) or requiring further investigation (red).
 * reserve capacity setting (0-40%) for those of you who prefer to fly to 0%
 
-[>>installation<<](https://github.com/offer-shmuely/RF2-dashboards/wiki/Installation)
+[installation](https://github.com/offer-shmuely/RF2-dashboards/wiki/Installation)
+
 ---
 
 
