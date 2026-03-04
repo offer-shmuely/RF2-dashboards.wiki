@@ -4,8 +4,8 @@ Step-by-step guide for installing RF2-dashboards widget on RadioMaster TX16S.
 
 ## Prerequisites
 
-- RadioMaster TX16S (or compatible EdgeTX color screen radio)
-- EdgeTX v2.11.3 or higher
+- RadioMaster TX16S (or compatible EdgeTX color-screen radio)
+- EdgeTX **v2.11.3 or higher**
 - Rotorflight v2.2 flight controller
 - USB cable
 
@@ -15,18 +15,19 @@ To check EdgeTX version: `MENU > RADIO SETUP > ABOUT > version`
 
 ### 1. Download the Widget
 
-1. Visit https://github.com/offer-shmuely/RF2-dashboards
+1. Visit [https://github.com/offer-shmuely/RF2-dashboards](https://github.com/offer-shmuely/RF2-dashboards)
 2. Click **Code** → **Download ZIP**
-3. Extract the ZIP file
+3. Extract the ZIP file on your computer
 
 ### 2. Copy Files to SD Card
 
-**Connect via USB:**
-- Connect TX16S to computer via USB cable
-- On the radio: `MENU > RADIO SETUP > USB Mode: Storage (SD)`
-- SD card will appear as a drive on your computer
+**Connect the radio via USB:**
+1. Connect TX16S to your computer with a USB cable
+2. On the radio: `MENU > RADIO SETUP > USB Mode` → select **Storage (SD)**
+3. The SD card appears as a removable drive on your computer
 
-**Copy Files:**
+**Copy the following folders** from the extracted ZIP to the SD card:
+
 ```
 SD-CARD/
  ├── SCRIPTS/
@@ -36,68 +37,95 @@ SD-CARD/
      └── rf2_server/        ← Copy from download
 ```
 
-**Important**: Copy both `SCRIPTS/RF2-dashboards/` and `WIDGETS/rf2_dashboard/` + `WIDGETS/rf2_server/`
+> **Important:** Both the `WIDGETS/rf2_dashboards/` and `WIDGETS/rf2_server/` folders are required. The dashboard widget (`rf2_dashboard`) reads and displays telemetry, while the server widget (`rf2_server`) handles communication with the flight controller in the background.
 
-Safely eject the SD card from your computer.
+Safely eject the SD card from your computer before unplugging.
 
+### 3. Add the Server Widget (Topbar)
 
-### 3. Add server Widget to Your Model
-1. Power on TX16S and select your model
-2. Press **MENU** → **US-SETUP** (or **SCREEN SETUP/WIDGETS**)
-3. Select the topbar
-4. Tap widget zone → **Select widget** → Choose **rf2_server**
+The `rf2_server` widget must run in the **topbar** at all times to relay telemetry to the dashboard.
 
-### 4. Add dashboard Widget to Your Model
 1. Power on TX16S and select your model
 2. Press **MENU** → **SCREEN SETUP** (or **WIDGETS**)
-3. Select a screen layout (recommend "Full screen" for main widget)
-4. Tap widget zone → **Select widget** → Choose **rf2_dashboard**
+3. Select the **topbar** area
+4. Tap a widget zone → **Select widget** → choose **rf2_server**
 
-### 4. Configure (Optional)
-Long-press the rf2_dashboard widget → **Widget settings** to configure:
-- **Dashboard style**: Choose between different dashboard layouts (Style 1, Style 2, Post-flight)
-- **Color themes**: Select color scheme for the dashboard
-- **Reserve capacity**: Set battery reserve percentage (0-40%)
+### 4. Add the Dashboard Widget
 
-### 5. Verify Installation
+1. Press **MENU** → **SCREEN SETUP** (or **WIDGETS**)
+2. Select a screen layout (recommend **Full screen** for the main dashboard)
+3. Tap a widget zone → **Select widget** → choose **rf2_dashboard**
 
-**Without Connection**: Widget displays RF2 logo with "No Connection"
+### 5. Configure (Optional)
 
-**With Connection**: Connect Rotorflight flight controller to see live telemetry:
-- Battery voltage/current
+Long-press the `rf2_dashboard` widget → **Widget settings** to configure:
+
+| Setting | Description |
+|---|---|
+| **Dashboard style** | Style 1, Style 2, Style 3 (Nitro), or Post-flight |
+| **Color theme** | Select color scheme |
+| **Reserve capacity** | Battery reserve percentage (0–40%) |
+
+### 6. Verify Installation
+
+**Without a connection:** Widget displays the RF2 logo with "No Connection" — this is normal.
+
+**With a connection:** Power on the Rotorflight flight controller and establish a radio link. You should see:
+- Battery voltage and current
 - RPM (head speed)
 - Temperature
 - GPS data (if available)
-- The rf2_server widget will display green dots indicating active communication
+- `rf2_server` widget shows green dots indicating active communication
+
+---
 
 ## Dashboard Styles
 
-**Style 1:**  
+**Style 1**
+
 ![Style 1](https://github.com/user-attachments/assets/e64ba49f-81d0-454a-ad93-c7a7bf33ffdf)
 
-**Style 2:**  
+**Style 2**
+
 ![Style 2](https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189)
+
+**Style 3 (Nitro)**
+
+![Style 3](https://github.com/user-attachments/assets/bdba767d-804b-4709-94d4-8bbf7fca5566)
+
+**Post-flight Summary** — automatically displayed after disarm, showing flight statistics and min/max sensor values.
+
+**Style 1**
+
+![Post-flight](https://github.com/user-attachments/assets/49349776-cbca-45e4-8ce9-95eb2cde1b9f)
+
+**Style 2**
+
+
+---
 
 ## Troubleshooting
 
-**Widget not in list?**
-- Verify files in correct folders: `SD:/WIDGETS/rf2_dashboard/main.lua` and `SD:/WIDGETS/rf2_server/main.lua`
-- Restart radio
-- Check EdgeTX version ≥ 2.11.3
+**Widget not appearing in the selection list?**
+- Verify the files are in the correct folders:
+  - `SD:/WIDGETS/rf2_dashboard/main.lua`
+  - `SD:/WIDGETS/rf2_server/main.lua`
+- Restart the radio
+- Confirm EdgeTX version is ≥ 2.11.3
 
-**Black screen or error?**
-- Add both `rf2_dashboard` AND `rf2_server` widgets
-- Check Lua console: `MENU > RADIO SETUP > Lua CONSOLE` for errors
+**Black screen or Lua error?**
+- Make sure both `rf2_dashboard` **and** `rf2_server` widgets are added
+- Check the Lua console for error messages: `MENU > RADIO SETUP > Lua CONSOLE`
 
-**No telemetry data?**
-- Power on flight controller
-- Check telemetry enabled: `MENU > MODEL SETUP > TELEMETRY`
-- Verify radio link active
+**No telemetry data displayed?**
+- Confirm the flight controller is powered on
+- Verify telemetry is enabled: `MENU > MODEL SETUP > TELEMETRY`
+- Check that the radio link is active
 
-**Widget disappeared after EdgeTX update?**
-- Known issue with EdgeTX < 2.11.3
-- Update to EdgeTX 2.11.3+ (recommended)
-- Re-add widgets if needed
+**Widget disappeared after an EdgeTX update?**
+- This is a known issue with EdgeTX versions below 2.11.3
+- Update to EdgeTX 2.11.3 or later
+- Re-add the widgets after updating
 
 
 # Flight Controller Settings
