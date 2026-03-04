@@ -79,31 +79,6 @@ Long-press the `rf2_dashboard` widget → **Widget settings** to configure:
 
 ---
 
-## Dashboard Styles
-
-**Style 1**
-
-![Style 1](https://github.com/user-attachments/assets/e64ba49f-81d0-454a-ad93-c7a7bf33ffdf)
-
-**Style 2**
-
-![Style 2](https://github.com/user-attachments/assets/db48e464-5c2c-479f-8128-add91d624189)
-
-**Style 3 (Nitro)**
-
-![Style 3](https://github.com/user-attachments/assets/bdba767d-804b-4709-94d4-8bbf7fca5566)
-
-**Post-flight Summary** — automatically displayed after disarm, showing flight statistics and min/max sensor values.
-
-**Style 1**
-
-![Post-flight](https://github.com/user-attachments/assets/49349776-cbca-45e4-8ce9-95eb2cde1b9f)
-
-**Style 2**
-
-
----
-
 ## Troubleshooting
 
 **Widget not appearing in the selection list?**
