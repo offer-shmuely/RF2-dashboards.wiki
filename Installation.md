@@ -102,6 +102,7 @@ Long-press the `rf2_dashboard` widget → **Widget settings** to configure:
 - Update to EdgeTX 2.11.3 or later
 - Re-add the widgets after updating
 
+---
 
 # Flight Controller Settings
 
