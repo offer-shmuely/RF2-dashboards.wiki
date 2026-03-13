@@ -1,4 +1,4 @@
-# Installation Guide - RadioMaster TX16S
+# Installation Guide
 
 Step-by-step guide for installing RF2-dashboards widget on RadioMaster TX16S.
 
